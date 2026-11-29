@@ -161,7 +161,6 @@ Contributions ka swagat hai! 🎉
   </tr>
 </table>
 
-<img src="https://contrib.rocks/image?repo=Nitmay2510/Hospital_Bill_Generation_System_Project" alt="Contributors" />
 
 <br/>
 
