@@ -111,19 +111,6 @@ python app.py
 
 ---
 
-## 📸 Preview
-
-<div align="center">
-
-| Patient Entry | Bill Preview |
-|:--:|:--:|
-| *Screenshot coming soon* | *Screenshot coming soon* |
-
-</div>
-
-> Screenshots ke liye repo mein `assets/` folder banayein aur yahan image link karein.
-
----
 
 ## 🗺️ Roadmap
 
